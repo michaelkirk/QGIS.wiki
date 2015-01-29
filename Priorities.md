@@ -1,13 +1,14 @@
 Links
 =====
-[Travis CI](https://travis-ci.org/qgis/QGIS/builds)
-[CDash testing matrix](http://dash.orfeo-toolbox.org/index.php?project=QGIS)
+ * [Travis CI](https://travis-ci.org/qgis/QGIS/builds)
+ * [CDash testing matrix](http://dash.orfeo-toolbox.org/index.php?project=QGIS)
 
 Testing ergonomics
 ------------------
 - [ ] [Get the unit tests passing on Mac](unit_tests_on_mac)!
 - [ ] Faster tests! Current run time: 242 seconds
 - [ ] Tests stealing focus
+- [ ] Mac tests running on Travis, affecting pull requests
 
 UX 
 --
