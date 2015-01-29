@@ -2,7 +2,7 @@ Currently Failing
 =================
 On my Macbook Pro Retina running Yosemite, 81% tests passed, 24 tests failed out of 125.
 
-- [ ]         16 - qgis_rendererstest (Failed)
+- [ ]         16 - [qgis_rendererstest](#16---qgis_rendererstest-failed) (Failed)
 - [ ]         18 - qgis_blendmodestest (Failed)
 - [ ]         31 - qgis_composerutils (Failed)
 - [ ]         38 - qgis_composermapgridtest (Failed)
@@ -362,5 +362,4 @@ canvas.setExtent(QgsRectangle( -165, 22, -20, 46 )) (145px wide)
 The extent in the test suite is ~36 pixels wide. I was able to get canvas on
 screen to more closely match the expected result when I set the extent to be
 145px wide
-
 
