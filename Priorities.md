@@ -9,7 +9,7 @@ Testing ergonomics
 - [ ] Faster tests! Current run time: 242 seconds
 - [ ] Tests stealing focus
 - [ ] Mac tests running on Travis, affecting pull requests
-- [ ] Travis not just reporting change? Error in travis.yml 
+- [ ] Travis not just reporting change? [Error in travis.yml](https://gist.github.com/michaelkirk/03cd4099d680325638d5) 
 
 UX 
 --
