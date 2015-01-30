@@ -3,6 +3,9 @@ Links
  * [Travis CI](https://travis-ci.org/qgis/QGIS/builds)
  * [CDash testing matrix](http://dash.orfeo-toolbox.org/index.php?project=QGIS)
 
+Priorities
+==========
+
 Testing ergonomics
 ------------------
 - [ ] Mac tests running on Travis, affecting pull requests. Stop losing ground!
