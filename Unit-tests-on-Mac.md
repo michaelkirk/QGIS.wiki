@@ -1,3 +1,27 @@
+Proposal to stop losing ground
+------------------------------
+Currently 24 unit tests are failing in the MacOS. 
+
+The has been talked about somewhat in these threads:
+http://osgeo-org.1560.x6.nabble.com/Failing-tests-consider-blockers-td5103837.html#a5103891
+
+A recurring comment is that we need to first "fix the tests" and then address the issue of not breaking them in the future. In the past, I've had good success reversing that strategy. That is - immediately install measures to make sure you're not breaking more tests, and then go back and gradually fix the broken tests as you work with reported bugs or feature related to that code.
+
+So, specifically, I'd like travis to additionally run the test suite on mac os. To that end, I've configured and automated the build on a forked QGIS, and simply black listed the tests known to fail on mac. These tests are skipped on Mac only, and continue to run on linux.
+
+The biggest risk I see here is that we're muting the noise from some broken tests. Another problem is that the build time for mac is significantly slower than on linux. But when I weigh that against the benefit of having automatic notification when a pull request breaks additional tests, I think this solution offers net benefit.
+
+If y'all want to adopt this, an admin of github.com/QGIS/qgis will have to email the following:
+
+```
+To: support@travis-ci.com
+
+Hello!
+
+Per this page: http://docs.travis-ci.com/user/multi-os/ I'm requesting multi-os build support for https://github.com/qgis/QGIS
+
+```
+
 Currently Failing
 =================
 On my Macbook Pro Retina running Yosemite, 81% tests passed, 24 tests failed out of 125.
