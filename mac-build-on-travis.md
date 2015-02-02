@@ -5,12 +5,15 @@ Slow Build
 ==========
 The test's are running, but the build takes too long.
 
-Time Line
----------
+Time Line (approximate)
+-----------------------
  * 00:00 build starts
  * 02:00 setup starts (`brew update && brew install`)
- * ??:?? setup finishes / compiling starts (`make -j2`)
- * ??:?? compiling finishes / test run starts
+ * 13:00 setup finishes / configure starts (`cmake`)
+ * 13:30 configure finishes / compiling starts (`make -j2`)
+ * 50:00 compiling finishes / test run starts
+
+One time compiling did finish in time, but no tests were found. Another time, compilation only got 75% finished.
 
 compiling
 ---------
