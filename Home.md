@@ -8,7 +8,7 @@ Priorities
 
 Testing ergonomics
 ------------------
-- [ ] Mac tests running on Travis, affecting pull requests. Stop losing ground!
+- [ ] [Mac tests running on Travis](mac-build-on-travis, affecting pull requests. Stop losing ground!
 - [ ] [Get the unit tests passing on Mac](Unit-tests-on-Mac)!
 - [ ] Faster tests! Current run time: 242 seconds
 - [ ] Tests stealing focus
