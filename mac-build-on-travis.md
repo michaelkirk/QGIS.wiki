@@ -8,8 +8,8 @@ The test's are running, but the build takes too long.
 Time Line
 ---------
  * 00:00 build starts
- * ??:?? setup starts
- * ??:?? setup finishes / compiling starts
+ * 02:00 setup starts (`brew update && brew install`)
+ * ??:?? setup finishes / compiling starts (`make -j2`)
  * ??:?? compiling finishes / test run starts
 
 compiling
