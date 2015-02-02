@@ -1,10 +1,23 @@
 After much tinkering, the build is compiling. 
-The test's are running, but the build takes too long.
+
 
 Slow Build
 ==========
+The test's are running, but the build takes too long.
 
-caching?
+Time Line
+---------
+ * 00:00 build starts
+ * ??:?? setup starts
+ * ??:?? setup finishes / compiling starts
+ * ??:?? compiling finishes / test run starts
+
+compiling
+---------
+1.5 virtual cores. We're already doing make -j 2, so perhaps that's not helpful. Though maybe the documentation is just referring to ubuntu boxes. **Maybe** macos is on more cores.
+
+
+caching
 --------
 Caching is available on the mac platform *only* if you are on a private box.
 
@@ -22,8 +35,3 @@ Thank you!
 
 Cheers, Mathias
 ```
-
-compiling
----------
-1.5 virtual cores. We're already doing make -j 2, so perhaps that's not helpful. Though maybe the documentation is just referring to ubuntu boxes. **Maybe** macos is on more cores.
-
