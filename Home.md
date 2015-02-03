@@ -1,7 +1,7 @@
 Links
 =====
- * [Travis CI](https://travis-ci.org/qgis/QGIS/builds)
- * [CDash testing matrix](http://dash.orfeo-toolbox.org/index.php?project=QGIS)
+* [Travis CI](https://travis-ci.org/qgis/QGIS/builds)
+* [CDash testing matrix](http://dash.orfeo-toolbox.org/index.php?project=QGIS)
 
 Priorities
 ==========
@@ -12,7 +12,8 @@ Testing ergonomics
 - [ ] [Get the unit tests passing on Mac](Unit-tests-on-Mac)!
 - [ ] Faster tests! Current run time: 242 seconds
 - [ ] Tests stealing focus
-- [ ] Travis not just reporting change? [Error in travis.yml](https://gist.github.com/michaelkirk/03cd4099d680325638d5) 
+- [ ] [Travis not just reporting change?](https://gist.github.com/michaelkirk/03cd4099d680325638d5)
+
 
 UX 
 --
